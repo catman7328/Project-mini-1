@@ -739,6 +739,10 @@ header .header {
   .content-seven .content .seven-noidung .seven-noidung-box-one {
     width: 100%;
   }
+  .content-seven .content p:first-child {
+    margin-bottom: 0;
+    margin-top: 30px;
+  }
 }
 /* end content-seven */
 
